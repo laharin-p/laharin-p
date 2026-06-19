@@ -1,24 +1,110 @@
-# 💫 About Me:
-## About Me<br><br>Hi, I'm Pathan Laharin 👋<br><br>📊 Aspiring Data Analyst with a strong interest in transforming data into meaningful insights and business value. I am currently developing expertise in Python, SQL, Power BI, and Artificial Intelligence through hands-on projects and continuous learning.<br><br>I am passionate about solving real-world problems, uncovering patterns from data, and leveraging modern AI technologies to drive smarter decisions. As a lifelong learner, I enjoy exploring emerging trends in Data Analytics, Generative AI, and automation.<br><br>My goal is to build impactful data-driven solutions, contribute to innovative teams, and grow into a professional who bridges the gap between Data Analytics and Artificial Intelligence.<br><br>🔭 I’m currently working on Data Analytics, SQL, Python, Power BI, and AI-powered projects<br><br>👯 I’m looking to collaborate on Data Analytics, AI, and Open Source projects<br><br>🌱 I’m currently learning Advanced SQL, Generative AI, Machine Learning, and Cloud Technologies<br><br>💬 Ask me about Python, SQL, Data Analysis, Power BI, Git, and AI Tools<br><br>⚡ Fun fact: I believe the future belongs to professionals who can combine Data Analytics, AI, and business understanding to create real-world impact.<br>
+# Hi 👋, I'm Pathan Laharin
 
+## 🚀 Aspiring Data Analyst | Python | SQL | Power BI | Excel
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/pathan-laharin/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:plaharin3@gmail.com) 
+Passionate about transforming raw data into actionable insights through data analysis, visualization, and business intelligence. I enjoy solving real-world problems using Python, SQL, Power BI, and AI-driven technologies while continuously expanding my analytical skill set.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=laharin-p&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=laharin-p&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=laharin-p&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+### 👨‍💻 About Me
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=laharin-p&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+* 🎓 Aspiring Data Analyst with a strong interest in Data Science and Artificial Intelligence
+* 📊 Skilled in Python, SQL, Power BI, Excel, and Data Visualization
+* 🌱 Currently enhancing my knowledge in Machine Learning and Advanced Analytics
+* 💡 Passionate about converting complex data into meaningful business insights
+* 🎯 Focused on building projects that demonstrate practical problem-solving and analytical thinking
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=laharin-p&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### 🛠️ Technical Skills
 
----
-[![](https://komarev.com/ghpvc/?username=laharin-p&icon=0&color=0)](https://visitcount.itsvg.in)
+#### Programming & Analytics
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+* Python
+* SQL
+* Pandas
+* NumPy
+
+#### Data Visualization
+
+* Power BI
+* Matplotlib
+* Microsoft Excel
+
+#### Core Concepts
+
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+* Data Visualization
+* Business Intelligence
+* Machine Learning (Beginner)
+
+### 📚 Currently Learning
+
+* Advanced SQL
+* Machine Learning
+* Artificial Intelligence
+* Data Visualization Best Practices
+* Business Intelligence Reporting
+
+### 📊 Featured Projects
+
+#### ❤️ Cardiac Risk Analysis
+
+* Analyzed healthcare datasets to identify potential cardiac risk factors.
+* Performed data cleaning, exploratory data analysis, and visualization.
+* Generated insights to support data-driven healthcare decisions.
+
+#### 📚 Smart Assignment Portal
+
+* Developed a web-based assignment management system.
+* Improved assignment submission and tracking workflows.
+* Applied web development and database management concepts.
+
+### 💼 Experience
+
+#### Campus Ambassador | Unstop
+
+* Represented Unstop at the campus level.
+* Promoted career development and skill-building initiatives.
+* Developed leadership, communication, networking, and collaboration skills.
+
+#### Web Development Intern | Placemantra
+
+* Worked on web development projects and practical assignments.
+* Gained hands-on experience with development workflows.
+* Collaborated in a professional project environment.
+
+### 🏆 Certifications
+
+* Data Science & Analytics Certification – HP LIFE / HP Foundation
+* AI For All Certification – Intel Technology India Pvt. Ltd. through Skill India Digital Hub
+* Introduction to Artificial Intelligence – Google (Coursera)
+* Data Analytics Job Simulation – Deloitte (Forage)
+* Data Analytics Essentials – Cisco Networking Academy
+* Microsoft AI Skills Fest Participant
+
+### 📜 Virtual Experience Programs
+
+#### Deloitte Data Analytics Job Simulation (Forage)
+
+* Completed practical data analytics tasks.
+* Gained exposure to business data analysis and insight generation.
+
+### 🌱 GitHub Goals for 2026
+
+* Build impactful Data Analytics projects
+* Strengthen SQL and Power BI expertise
+* Explore Machine Learning applications
+* Create end-to-end Data Analysis case studies
+* Contribute to open-source projects
+
+### 🎯 Career Objective
+
+Aspiring Data Analyst seeking opportunities to leverage analytical thinking, Python, SQL, Power BI, and business intelligence skills to transform data into meaningful insights, support strategic decision-making, and create measurable business impact.
+
+### 📫 Connect With Me
+
+* LinkedIn: [https://www.linkedin.com/in/pathan-laharin/]
+* Portfolio: [https://portfolio-ppp.netlify.app/]
+* Email: [plaharin3@gmail.com](mailto:plaharin3@gmail.com)
+
+### ⚡ Fun Fact
+
+I believe every dataset tells a story, and my goal is to uncover insights that drive smarter decisions and real-world impact.
